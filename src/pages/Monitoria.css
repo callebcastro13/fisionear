@@ -1,0 +1,82 @@
+.monitoria-container {
+  text-align: center;
+  padding: 40px;
+  color: #333;
+  background-color: #f9f9f9;
+  min-height: 100vh;
+}
+
+.grafico-container {
+  margin: 40px auto;
+  width: 90%;
+  max-width: 700px;
+  background: #fff;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+}
+
+.legendas {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin-top: 20px;
+}
+
+.legenda-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 500;
+}
+
+.bolinha {
+  width: 15px;
+  height: 15px;
+  border-radius: 50%;
+}
+
+.historico-container {
+  margin-top: 40px;
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  width: 90%;
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.historico-container h2 {
+  color: #2e7d32;
+}
+
+.historico-container ul {
+  list-style-type: none;
+  padding: 0;
+  text-align: left;
+  margin-top: 10px;
+}
+
+.historico-container li {
+  background: #e8f5e9;
+  padding: 10px;
+  border-radius: 8px;
+  margin-bottom: 8px;
+}
+
+.botao-download {
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 10px;
+  margin-top: 15px;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+.botao-download:hover {
+  background-color: #43a047;
+}

@@ -1,0 +1,17 @@
+{
+  "files": {
+    "main.css": "/fisionear/static/css/main.692764f4.css",
+    "main.js": "/fisionear/static/js/main.a84c3b26.js",
+    "static/media/pernas.jpeg": "/fisionear/static/media/pernas.d93451f9797b6b9c7e87.jpeg",
+    "static/media/ombros.jpeg": "/fisionear/static/media/ombros.6e6211eaff430c856084.jpeg",
+    "static/media/coluna.jpeg": "/fisionear/static/media/coluna.201a769e29016825098a.jpeg",
+    "static/media/logo.jpeg": "/fisionear/static/media/logo.54e2cb1920a2feff9b45.jpeg",
+    "index.html": "/fisionear/index.html",
+    "main.692764f4.css.map": "/fisionear/static/css/main.692764f4.css.map",
+    "main.a84c3b26.js.map": "/fisionear/static/js/main.a84c3b26.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.692764f4.css",
+    "static/js/main.a84c3b26.js"
+  ]
+}
